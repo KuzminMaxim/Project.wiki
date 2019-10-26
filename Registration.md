@@ -1,5 +1,4 @@
-## ModelDB
-### Registration
+### RegistrationDB
 Field | Type of data 
 ------|--------
 Id | int
