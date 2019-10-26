@@ -1,5 +1,5 @@
 ### Home page
 Field | Type of data 
 ------|---------------------
-Avatar = | blob 
-Name | Text  
+Name = RegistrationDB.name| Text NOT NULL
+Avatar | blob 
