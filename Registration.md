@@ -1,7 +1,7 @@
 ### RegistrationDB
 Field | Type of data 
 ------|--------
-Id | int
-Name | Text 
-Password | Text
-Email | Text
+Id | int NOT NULL Auto_increment
+Name | Text NOT NULL
+Password | Text NOT NULL
+Email | Text NOT NULL
