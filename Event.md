@@ -1,11 +1,14 @@
 ### EventDB
+
+ObjectType Event
+--------------------
 Field | Type of data 
 ------|---------
-Id | int NOT NULL auto_increment
-Name | Text NOT NULL
-Time | Date NOT NULL
-Date_of_creation | Date NOT NULL
-lat | Float(10,6) NOT NULL
-lng | Float(10,6) NOT NULL
+Event_id | long NN auto_increment PK
+Event_Name | Text NN FK(Chat_name)
+Event_Time | Time NN
+Date_of_creation | Date NN FK(Chat.Date_of_creation)
+lat | Float(10,6) NN
+lng | Float(10,6) NN
 
  
