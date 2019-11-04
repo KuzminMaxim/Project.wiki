@@ -1,7 +1,10 @@
-### RegistrationDB
-Field | Type of data 
+### Registration/authorization
+---------------------
+ObjectType users
+---------------------
+Attributes | Type of data 
 ------|--------
-Id | int NOT NULL Auto_increment
-Name | Text NOT NULL
-Password | Text NOT NULL
-Email | Text NOT NULL
+Id | long NN auto_increment PK
+Email | Text NN
+Name | Text NN
+Password | Text NN
