@@ -8,3 +8,4 @@ Id | long NN auto_increment PK
 Email | Text NN
 Name | Text NN
 Password | Text NN
+Avatar | blob
