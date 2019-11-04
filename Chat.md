@@ -1,8 +1,11 @@
 ### Chat
-Field | Type of data 
+
+ObjectType Chat
+-----------------
+Attributes | Type of data 
 ------|---------
-Id | int NOT NULL Auto_increment
-Message | Text NOT NULL
-Time_of_creation | Date NOT NULL
-Name_of_user | Text NOT NULL
+Chat_Id | long NN auto_increment PK
+Chat_name | Text NN
+Date_of_creation | Date NN
+Name_of_creator | Text NN
 
